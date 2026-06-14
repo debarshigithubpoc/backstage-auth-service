@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1beta1
+kind: Component
+metadata:
+  name: auth-service
+  description: Authentication service for handling user authentication and authorization
+  tags:
+    - react
+  links:
+    - url: https://www.wikipedia.org/
+      title: Admin Dashboard
+      icon: admin_panel_settings
+      type: Admin Dashboard
+spec:
+  type: service
+  lifecycle: production
+  owner: team-auth
+
